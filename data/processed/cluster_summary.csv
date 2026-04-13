@@ -1,0 +1,3 @@
+cluster_id,size,mean_text_area_ratio,mean_object_count,mean_color_count,mean_brightness,mean_visual_complexity
+0,142,0.4973,0.37,0.38,-1.7016,0.39
+1,590,-0.1197,-0.09,-0.09,0.4095,-0.09
